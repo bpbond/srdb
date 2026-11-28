@@ -95,12 +95,12 @@ if(any(!entered)) {
          paste(unique(srdb$Study_number)[!entered], collapse = ", "))
 }
 # Every study number in srdb-studies marked as entered should be srdb-data
-# study_DE_Ys <- srdb_studies$Study_number[ srdb_studies$DE == "Y"]
-# in_srdb <- study_DE_Ys %in% srdb$Study_number
-# if(any(!in_srdb)) {
-#     stop("'Y' study_numbers in srdb-studies not in srdb-data: ",
-#          paste(study_DE_Ys[!in_srdb], collapse = ", "))
-# }
+study_DE_Ys <- srdb_studies$Study_number[ srdb_studies$DE == "Y"]
+in_srdb <- study_DE_Ys %in% srdb$Study_number
+if(any(!in_srdb)) {
+    stop("'Y' study_numbers in srdb-studies not in srdb-data: ",
+         paste(study_DE_Ys[!in_srdb], collapse = ", "))
+}
 # This is TODO for later -- will take a lot of investigative work
 
 # Every study number should be contiguous in the data file
