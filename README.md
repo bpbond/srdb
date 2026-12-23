@@ -4,7 +4,7 @@
 # srdb
 
 Global soil respiration database
-Last data update: 20 December 2026
+Last data update: 23 December 2026
 
 ## About
 
@@ -36,6 +36,7 @@ but it was a lot of work, and didn't seem to be used, so we stopped updating it.
 
 Date	   	|	Change
 -------- | ------------------------------------------------------------
+20261223 | Corrections for study duplication and data inconsistency; many thanks to independent researcher Chung Tu for flagging.
 20261220 | Extensive 2024-2025 data entered by Jinshi Jian and students.
 20261122 | Data entered by Grace Mathew.
 20251230 | Data entered by Grace Mathew, mostly 2010-2020 observations.
