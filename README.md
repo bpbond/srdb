@@ -37,7 +37,7 @@ but it was a lot of work, and didn't seem to be used, so we stopped updating it.
 
 Date	   	|	Change
 -------- | ------------------------------------------------------------
-20261223 | Corrections for study duplication and data inconsistency; many thanks to independent researcher Chung Tu for flagging.
+20261223 | Corrections for study duplication and data inconsistency; many thanks to independent researcher Chung Tu (ORCID: [0009-0008-0939-3791](https://orcid.org/0009-0008-0939-3791)) for flagging.
 20261220 | Extensive 2024-2025 data entered by Jinshi Jian and students.
 20261122 | Data entered by Grace Mathew, mostly 2010-2020 observations.
 20250503 | Data up to 2022 entered by Ava Cook and Jennifer Mendez Gomez.
