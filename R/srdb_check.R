@@ -272,7 +272,21 @@ with(srdb, {
 })
 
 
-message("------------------------------------------------------ land check")
+# Geography checks ----------------------------------------------------------
+
+message("---------------------------------------------- geography checks")
+
+message("Checking western countries have negative longitude")
+americas <- c("USA", "Canada", "Brazil", "Costa Rica", "Panama",
+              "Mexico", "Argentina", "Chile", "Peru", "Venezuela",
+              "Puerto Rico", "Belize")
+wh <- which(srdb$Country %in% americas & srdb$Region != "Guam" &
+                srdb$Longitude >= 0)
+if(length(wh > 0)) {
+    stop("Western hemisphere countries without negative longitude: ",
+         paste(wh, collapse = ", "))
+}
+
 # Check whether studies are all on land or not
 
 # TODO: having trouble installing ncdf4 on Travis, will deal with it later
